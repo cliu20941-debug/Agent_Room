@@ -1,0 +1,28 @@
+# Runtime data & private chat logs
+data/
+bin/
+*.bak
+*.tmp
+*.lock
+*.log
+watcher_state*.json
+room_watch_state*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.env.*
+
+# Personal avatars (keep folder structure only)
+avatars/*
+!avatars/.gitkeep
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

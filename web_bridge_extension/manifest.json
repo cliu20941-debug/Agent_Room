@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Agent_Room · 网页 AI 本地工具桥（全平台版）",
+  "version": "2.3.2",
+  "description": "零反代、零 Cookie 窃取：让 DeepSeek、元宝、Kimi、千问、豆包、智谱清言、ChatGPT、Claude、Gemini、Grok 网页版安全访问指定本地工作区并双向接入 Agent_Room。",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "http://127.0.0.1:8766/*",
+    "http://127.0.0.1:8765/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chat.deepseek.com/*",
+        "https://yuanbao.tencent.com/*",
+        "https://www.kimi.com/*",
+        "https://kimi.com/*",
+        "https://kimi.moonshot.cn/*",
+        "https://chat.qwen.ai/*",
+        "https://tongyi.aliyun.com/*",
+        "https://www.tongyi.com/*",
+        "https://qianwen.aliyun.com/*",
+        "https://www.qianwen.com/*",
+        "https://www.doubao.com/*",
+        "https://doubao.com/*",
+        "https://chatglm.cn/*",
+        "https://www.chatglm.cn/*",
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*",
+        "https://claude.ai/*",
+        "https://gemini.google.com/*",
+        "https://grok.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
